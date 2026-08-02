@@ -1,0 +1,1734 @@
+/* ************ ◆正在加載設定◆ ************ */
+.user_0 {
+	display:none;/*正在加載關閉設定*/
+	/*
+	background-color:#000000 !important;
+	color: #000000;
+	*/
+}
+
+/* Main Style */
+
+@import url(http://www.eevision.com.tw/ezcatfiles/sdt155/style/common/layout.css);
+@import url(http://www.eevision.com.tw/ezcatfiles/sdt155/style/common/common.css);
+div.fullwidth {
+}
+div.account * {
+        position:static !important;
+}
+p {
+	margin: 0;
+}
+.right {
+	text-align: right !important;
+}
+.mo_vote a.close {
+	top: 13px;
+}
+.mo_vote .md_top .layer_01 {
+        position: relative;
+}
+.msgcontent {
+        z-index: 99991;
+	width: 500px;
+	margin: 20px auto;
+	filter: alpha(opacity=90);
+	-moz-opacity: 0.90;
+	opacity: 0.90;
+	background: #FFF;
+	padding: 10px;
+}
+.mo_vote {
+        z-index: 99990;
+	width: 500px;
+	margin: 20px auto;
+	filter: alpha(opacity=90);
+	-moz-opacity: 0.90;
+	opacity: 0.90;
+}
+#floatDiv {
+	width: 100%;
+	background: #000;
+	cursor: default;
+	filter: alpha(opacity=60);
+	-moz-opacity: 0.6;
+	opacity: 0.6;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index:9990;
+
+	height: 2800px;
+}
+#msgbox {
+	position: absolute;
+	width: 99%;
+	z-index: 9999;
+}
+.hideThis {
+	display: none;
+}
+.showThis {
+	display: block;
+}
+.logdiv{
+	position:absolute;
+	width:100px;
+	visibility:hidden;
+}
+.logtd {
+	height: 8px;
+}
+.signdiv{
+	position:absolute;width:190px;display:block;border:1px solid #91b357;background:#ffffff;z-index:1000;
+}
+/*@_@*/
+.msgdiv{
+/*	z-index:999;
+	color: #F00;*/
+}
+a.close {
+position: absolute;
+right: 2px;
+top: 3px;
+width: 18px;
+height: 18px;
+background: url("images/closenormal.gif") no-repeat !important;
+text-indent: -9999px;
+}
+a.close:hover {
+background: url("images/closehover.gif") no-repeat !important;
+}
+#logdiv .row_01_left,
+#logdiv .row_02_left {
+padding-left: 10px;
+}
+#logdiv .row_01_left,
+#logdiv .row_01_right {
+background: none !important;
+}
+#logdiv .row_01_right input,
+#logdiv .row_02_right input {
+background-color:#dddedc;
+width: 80px;
+}
+table.leftword {
+	margin: 0 auto;
+	width: 95% !important;
+}
+.baseTB td {
+	padding: 3px 5px;
+	background: #F3F3F3;
+}
+.baseTH {
+	padding: 3px 5px;
+	background: #eee;
+	border-bottom: 1px #ccc solid;
+}
+/*th{
+background: #58bce9;
+}*/
+table.listmod_4 td {
+
+
+}
+table.leftword div.reply {
+	border: 1px #000 solid;
+	margin: 10px 10px 10px 50px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #387A2BB;
+	background: #E1F1E4;
+	padding:5px;
+}
+.postDiv {
+	margin: 0 auto;
+	width: 80%;
+}
+div.layout_center{
+        margin: 0 auto;
+}
+div.layout_left{
+        margin: 0 auto 0 0;
+}
+div.layout_right{
+        margin: 0 0 0 auto;
+}
+
+/* Main Style */
+
+div.fullwidth {
+}
+div.account * {
+        position:static !important;
+}
+
+input.checkbox,
+input.radio,
+input.image {
+width:auto !important; 
+	border: 0 !important;
+	background: none;
+}
+.wrap {
+	clear: both;
+}
+.baseTB .baseTH {
+	text-align: left;
+	}
+input.count {
+	width: 35px;
+	height: 14px;
+	border-width: 1px;
+	background: #ffffff;
+}
+.baseTB .desc {
+	margin: 0 0 0 60px;
+	padding-top: 2px;
+}
+.clickbutton_1 {
+	height: 21px;
+	padding: 2px 2px 1px 12px;
+	cursor: pointer;
+	background: #ECE9D8 url("http://www.eevision.com.tw/ezcatfiles/sdt155/style/2052/images/opened.gif") no-repeat 3px 50%;
+	border-width: 1px;
+	margin-left: 5px;
+}
+.clickbutton_2 {
+	height: 21px;
+	padding: 2px 2px 1px 12px;
+	cursor: pointer;
+	background: #ECE9D8 url("http://www.eevision.com.tw/ezcatfiles/sdt155/style/2052/images/closed.gif") no-repeat 3px 50%;
+	border-width: 1px;
+	margin-left: 5px;
+}
+.showThis {
+	display: block;
+}
+.hideThis {
+	display: none;
+}
+.desc blockquote {
+	border: 1px #CCC dashed;
+	padding: 5px;
+	background: #F5F5F5;
+}
+.center {
+	text-align: center;
+}
+.control p {
+	padding: 7px;
+}
+.control input {
+	padding: 3px;
+	cursor: pointer;
+}
+
+		
+
+
+
+
+
+/*頁面整體背景設定*/
+body {
+	margin: 0px;
+}
+form {
+display: inline;
+margin: 0;
+}
+ul,p {
+        margin-top: 0;
+        margin-bottom: 0;
+}
+
+input.radio {
+	border: 0 !important;
+	
+}
+input.checkbox {
+	border: 0 !important;
+}
+.wrap {
+	clear: both;
+}
+
+div.head .layer_01 {
+position: relative;
+}
+div.navbar {
+	z-index: 200;	
+	height: 34px;
+	white-space: nowrap;
+}
+div.navbar div {
+	padding: 10px 0 0 0px;
+	height: 19px;
+}
+div.navbar ul {
+	white-space: nowrap;
+	z-index:300;
+	margin: 0;
+	padding: 0;
+}
+div.navbar li {
+	list-style: none;
+    display: block;
+    float:left;
+    padding: 0px;
+    height:24px;
+    background: url("images/menu.gif") repeat-x right -24px;
+}
+
+div.navbar li a,
+div.navbar li a:link,
+div.navbar li a:visited {
+display: block;
+font-weight: bold;
+text-decoration: none;
+background: url("images/menu.gif") repeat-y left top ;
+height:20px;
+padding: 4px 20px 0 20px;
+}
+* html div.navbar li a {
+width: 10px;
+}
+div.marquee {
+	background: none;
+	font-weight: bold;
+	padding: 3px;	
+	width: 300px;
+float:left;
+}
+div.logo { /*logo*/
+	text-align: left;
+	margin:4px ; bottom : 9px ;
+}
+
+div.company {
+padding-left:15px;
+
+}
+
+div.banner {
+	text-align: left;
+padding-top:10px;
+}
+div#hdAds {
+	text-align: left;
+
+}
+
+div.searchbar {
+	position: absolute;
+	right: 5px;
+	top: 2px;
+	height: 20px;
+	text-align: left; 
+	padding-right: 10px;
+	padding-bottom: 20px;
+}
+div.searchbar div form, div.searchbar input, div.searchbar div img {
+	margin: 0;
+	padding: 0;
+}
+div.searchbar div {
+	padding-top: 3px;
+	vertical-align: top;
+}
+div.searchbar div table td {
+	padding: 0 5px 0 0;
+}
+div.searchbar input.keyword {
+	border:0;
+	height: 14px;
+	background:#809c62;
+	width: 100px;
+	/* background: url("images/searchinput_bg.gif") no-repeat 100% 0 fixed !important; */
+	border: 1px #637f45 solid;
+	color: #fff;
+}
+
+/* container */
+
+table.container td.body {
+
+}
+div.row_0 {
+	padding-right: 0px;
+}
+/* 三欄式最外圈table框架設定，左右背景延申[ 頁面整體設定 ][ 頁面寬度0時 ]，要調總寬度px，一般寬度100% */
+table.box {
+	width:100%;
+}
+/*左欄背景設定( 加上框架設定也ok )*/
+td.col_01 {
+}
+/*中欄背景設定( 加上框架設定也ok )*/
+td.col_02 {
+}
+/*右欄背景設定( 加上框架設定也ok )*/
+td.col_03 {
+}
+/*左欄框架設定*/
+div.col_01 {
+}
+/*中欄框架設定*/
+div.col_02 {
+}
+/*右欄框架設定*/
+div.col_03 {
+}
+/*@_@*/
+div.col_01 div.top div.d_03 {
+}
+div.col_01 div.middle {
+	padding-right:0px;
+	padding-left: 0px;
+}
+div.col_01 div.bottom div.d_03 {
+}
+/*@_@*/
+div.col_02 div.top div.d_03 {
+}
+div.col_02 div.middle{
+	padding-left:0px;
+	padding-right:0px;
+	}
+div.col_02 div.bottom div.d_03 {
+}
+/*@_@*/
+div.col_03 div.top div.d_03 {
+}
+div.col_03 div.middle  {
+	padding-right:0px;
+	padding-left:0px;
+}
+div.col_03 div.bottom div.d_03 {
+}
+ /*(foot/counter/copyright/gotop) */
+
+/*@_@和TOP有關聯*/
+div.foot {
+	margin:0px;
+	position: relative;
+}
+/*@_@*/
+table.container td.foot {
+	vertical-align: top;
+	padding-left: 0px;
+	background: #FFF ;
+}
+/*@_@*/
+div.counter {
+	text-align: center;
+	padding-right: 0px;
+	color: #000;
+}
+/*@_@*/
+div.foot div.layer_02 {
+}
+/*@_@*/
+div.foot div.layer_01 {
+}
+/* 底部最外圈div框架設定，寬度調px會靠左，寬度調100%會置中 */
+div.foot div.copyright {
+text-align: center;
+width:100%;
+}
+/*@_@*/
+div.foot div.gotop {
+position: absolute;
+width: 35px;
+height: 13px;
+right: 25px;
+top: 3px;
+display:;
+}
+
+/* Modules Title */
+
+div.col_02 div.showborder{
+padding: 0 5px;
+}
+div.col_02 div.showborder div.md_top div.layer_02{
+}
+div.col_02 div.mo_login div.md_top div.layer_01,
+div.col_02 div.showborder div.md_top div.layer_01{
+border-bottom : 1px  dotted #e2e2e2;
+}
+
+div.mo_cgmenu div.md_top div.layer_03,
+div.mo_login div.md_top div.layer_03,
+div.showborder div.md_top div.layer_03,
+div.noborder div.md_top div.layer_03 {
+padding-left: 5px;
+}
+div.col_02 div.noborder div.md_top div.layer_01{
+}
+
+/* Modules Content 
+div.col_01 div.showborder div.md_middle div.layer_03,
+div.col_03 div.showborder div.md_middle div.layer_03 {
+	background-color: #fff;
+}
+div.col_02 div.showborder div.md_middle div.layer_03{
+background-right: url("imager/bg.gif") no-repeat;
+}
+div.col_02 div.showborder div.md_middle div.layer_02{
+}*/
+
+
+/* Modules Foot */
+/*div.col_01 div.showborder div.md_bottom div.layer_03{
+height:25px;
+}
+div.col_03 div.showborder div.md_bottom div.layer_03{
+	height:25px
+}
+div.col_01 div.showborder div.md_bottom div.layer_02,
+div.col_03 div.showborder div.md_bottom div.layer_02{
+	height:25px
+}
+div.col_01 div.showborder div.md_bottom div.layer_01,
+div.col_03 div.showborder div.md_bottom div.layer_01{
+	height:25px;
+}
+div.col_02 div.showborder div.md_bottom div.layer_03{
+	padding-left:12px;
+	height:36px;
+}
+div.col_02 div.showborder div.md_bottom div.layer_02{
+	padding-right:316px;
+	height:36px;
+}
+div.col_02 div.showborder div.md_bottom div.layer_01{
+	height:36px;
+}*/
+
+
+
+
+/* showborder/noborder */
+/*@_@*/
+div.md_middle div.layer_01{
+
+}
+/*@_@*/
+div.md_bottom{
+}
+table.special {
+	text-align: left;
+	width: 100%;
+}
+/*表格陳列 商品明細標題文字 滑鼠前*/
+table.special table td A {
+	line-height: 18px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-decoration: none;
+}
+/*表格陳列 商品明細標題文字 滑鼠後*/
+table.special table td A:hover {
+	line-height: 18px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-decoration: underline;
+}
+/*【推薦模組建立】【相關連結模組】商品明細 簡單說明文字*/
+table.special table td {
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 16px;
+	color: #8C8C8C;
+}
+/*【推薦模組建立】【相關連結模組】商品明細標題 icon小圖 外圍間距設定*/
+.special table img {
+	padding-top: 3px;
+}
+div.more { 
+	text-align: right;
+}
+div.more a {
+	background: url("images/icon_mdl_more.gif") no-repeat 0px 50%;
+	height:10px;
+	padding-left: 15px;
+}
+
+
+/***last update***/
+div.showhr div.md_top,div.showhr div.md_bottom,div.nohr div.md_top,div.nohr div.md_bottom {
+	display: none;
+}
+div.nohr div.md_middle {
+	border: 0;
+	padding: 0 3px 3px 3px;
+}
+div.showhr div.md_middle {
+	border:0;
+	color:#2b6a19;
+	border-bottom: 1px #ccc solid;
+	text-align:center;
+}
+div.showhr {
+	margin-bottom: 5px;
+}
+
+/***search***/
+div.search {
+        margin: 10px 10px 5px 10px;
+}
+div.search div.tips span {
+	margin-right: 0px;
+}
+div.advsearch .md_top, div.advsearch .md_bottom {
+	display: none;
+}
+div.advsearch div.md_middle {
+	border: 1px #CCC solid;
+	background: #f8fbf6;
+}
+div.advsearch div.md_middle div.layer_01 table td {
+	padding: 2px 10px 5px 2px;
+	line-height: 1.35em;
+}
+div.advsearch div.md_middle div.layer_01 input {
+	height: 14px;
+	margin: 0 5px;
+}
+div.mo_search,div.mo_asosearch {
+	margin-bottom: 5px;
+}
+
+div.mo_search div.md_top, div.mo_search div.md_bottom {
+	display: none;
+}
+div.mo_search div.md_middle div.layer_01 {
+	padding: 3px;
+}
+div.mo_search div.key {
+	margin-bottom: 3px;
+}
+div.mo_search div.key input {
+	width: 85%;
+	height: 16px;
+	border: 1px #999 solid;
+	margin-left:4px;
+	margin-bottom:3px;
+}
+div.col_01 div.mo_search {
+border-top: 1px #e3e4e2 solid;
+background:url("images/col01_bg.gif") no-repeat;
+padding-top: 95px;
+padding-left:8px;
+padding-bottom:10px;
+border-bottom:1px #e3e4e2 solid;
+}
+
+/***account***/
+div.account div.md_top{
+	display:none;
+}
+div.bill div.md_top div.layer_01,
+div.bill div.md_top div.layer_02,
+div.bill div.md_top div.layer_03,{
+	background:none;
+}
+div.bill div.md_top div.layer_03 h3{
+	font-size:14px;
+	position: relative;
+	top: 25px;
+	left:5px;
+}
+div.account {
+	margin: 0 40px 5px 40px;
+}
+div.title {
+	margin: 10px 0 0px 0;
+	padding: 4px 0 4px 3px;
+	border-top: 1px #90a867 solid;
+	border-left:1px #90a867 solid;
+	boeder-right:1px #90a867 solid;
+	background: #deebc7;
+}
+table.account {
+	width: 100%;
+	border:1px #90a867 solid;
+	border-width:1px 0 0 1px;
+}
+table.account td {
+
+	border:1px #cbe2a5 solid;
+	border-width:0px 1px 1px 0px;
+}
+div.account td, table.account td {
+	padding: 3px 0;
+}
+table.account td input {
+
+}
+div.account td.row_01_left,table.account td.row_01_left {
+	text-align: right;
+	width:25%;
+	padding-right: 7px;
+
+}
+
+div.account td.row_01_right,table.account td.row_01_right {
+	text-align: left;
+	padding-left: 7px;
+}
+div.account td.row_02_left,table.account td.row_02_left{
+	text-align: right;
+	padding-right: 7px;
+	
+}
+div.account td.row_02_right,table.account td.row_02_right
+{
+	text-align: left;
+	padding-left: 7px;
+	
+}
+
+table.account td.row_01_right input,
+table.account td.row_02_right input{
+	background: #fff;
+}
+
+
+div.account div.md_bottom div.layer_01 {
+	height: 7px;
+}
+
+/***acctmsg***/
+div.acctmsg {
+        margin: 0 25px 5px 25px;
+}
+div.acctmsg div.md_middle div.layer_03 {
+	min-height: 300px;
+}
+div.acctmsg div.md_middle div.layer_01 {
+	padding: 40px 100px;
+	text-align: center;
+}
+div.acctmsg div.msg {
+	margin: 0;
+	text-align: left;
+	background: #ECECEC;
+	border: 1px #000 solid;
+	padding: 15px;
+}
+
+/***login***/
+div.login div.md_middle div.layer_03 {
+	min-height: 200px;
+}
+div.login div.md_middle {
+	border: 1px #e3e4e2 solid;
+}
+div.login div.md_top {
+	width: 150px;
+	padding-left:5px;
+	
+}
+div.login div.md_top div.layer_03{
+	padding-left:14px;
+	height:25px;
+	
+
+}
+
+div.login div.md_top div.layer_02{
+	
+}
+div.login div.md_top div.layer_01{
+	height:25px;
+}
+
+div.login {
+	margin: 0 auto;
+	width: 600px;
+}
+div.login table {
+	width: 100%;
+	margin-top: 10px;
+}
+div.login td {
+        padding: 3px 0;
+}
+div.login td input {
+    height: 14px;
+	border: 1px #ccc solid;
+}
+div.login td.row_01_left {
+        text-align: right;
+        width: 45%;
+        padding-right: 7px;		
+}
+div.login td.row_02_left {
+        text-align: right;
+        padding-right: 7px;
+}
+div.mo_login {
+	margin-bottom: 5px;
+border-bottom:1px #e3e4e2 solid;
+}
+
+div.login div.tips {
+	position: relative;
+	top: 160px;
+	text-align: center;
+}
+.row_login input{
+text-align: center;
+border-top:1px #a5c291 solid;
+border-botom:1px #7a9467 solid;
+border-left:1px #a5c291  solid;
+border-right:1px #7a9467 solid;
+background:#daf0c9;
+}
+
+/* (viewcart/popcart) */
+/*購物車 最外圈div框架設定*/
+div.viewcart {
+	/*margin: 0 30px 5px 30px;*/
+}
+/*@_@*/
+div.viewcart div.md_top div.layer_01,
+div.viewcart div.md_top div.layer_02,
+div.viewcart div.md_top div.layer_03{
+}
+div.viewcart div.md_top div.layer_03 h3{
+	font-size:14px;
+}
+div.viewcart div.msg {
+	border: 0;
+	background: none;
+	padding: 40px 10px;
+	width: 400px;
+	text-align: left;
+}
+div.viewcart div.md_middle div.layer_03 {
+	min-height: 200px;
+}
+.popcart {
+    background: #FFF url("images/bg.gif") repeat-x;
+	padding-top: 7px;
+}
+body.popcart div.viewcart div.md_bottom div.layer_01 {
+	height: 7px !important;
+}
+body.popcart a {
+	padding: 1px 3px;
+	text-decoration: none;
+}
+body.popcart div.viewcart {
+	background: #FFF;
+}
+/*購物車 線框設定*/
+table.viewcart {
+	width: 100%;
+	border: 1px #90a867 solid;
+	border-width: 1px 0 0 1px;
+	margin-top: 10px;
+	background:#ffffff;
+}
+/*購物車 線框和底色設定*/
+table.viewcart td,
+table.viewcart th
+{
+	padding: 2px 4px;
+	border: 1px #CBE2A5 solid;
+	border-width: 0 1px 1px 0;
+}
+
+
+table.viewcart thead th {
+	height: 22px;
+	white-space: nowrap;
+}
+
+table.viewcart td input {
+	height: 14px;
+	border-width: 1px;
+	border-color: #bcbbbb;
+	margin: 0;
+	padding-left: 2px;
+}
+table.viewcart td.row_01 {
+	background: #FFF;
+}
+table.viewcart td.row_02 {
+	background: #ffffff;
+}
+table.viewcart td div {
+	text-align: right;
+}
+table.control {
+	width: 100%;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+table.control input {
+	cursor: hand;
+}
+table.control td {
+	text-align: center;
+}
+table.control td div {
+	text-align: right;
+}
+
+/***check***/
+div.check {
+	margin-bottom: 5px;
+	padding: 2px;
+}
+div.checkall {
+	margin: 0;
+	float: right;
+}
+div.checkall a{display:inline}
+div.checkall img {
+	margin-left: 10px;
+}
+
+/***bill***/
+/*購物車 結帳頁面 最外圈div設定*/
+div.bill {
+	/*margin: 0 20px 5px 20px;*/
+}
+div.bill div.msg {
+	margin: 0 20%;
+	border-style: dotted;
+	background: none;
+	padding: 20px 10px;
+	width: 300px;
+	text-align: left;
+}
+div.bill div.md_middle div.layer_03 {
+	min-height: 0px;
+}
+table.bill td div {
+	text-align: right;
+}
+table.bill {
+	width: 100%;
+        border: 1px #A8BEF8 solid;
+        border-width: 0 0 1px 1px;
+        margin-top: 10px;
+}
+table.bill td {
+        padding: 2px 4px;
+        border: 1px #A8BEF8 solid;
+        border-width: 0 1px 1px 0;
+        height: 24px;
+}
+table.bill thead td {
+	border-bottom: 1px #819ADE solid;
+	background: #dedede;
+	height: 24px;
+}
+div.checkoutmsg div.md_middle div.layer_01 {
+	padding-left: 150px;
+	padding-right: 150px;
+}
+div.checkoutmsg div.msg {
+	margin-top: 0;
+}
+
+/***query***/
+div.mo_query {
+	margin: 0 25px 5px 25px;
+}
+div.mo_query div.md_top div.layer_01 h3 {
+	height: 10px;
+	background: none;
+	border: 0;
+}
+div.mo_query div.msg {
+	margin-top: 0;
+}
+div.mo_query div.desc {
+	margin-bottom: 0;
+}
+div.mo_query div.md_middle div.layer_01 table {
+	width: 100%;
+}
+table.query{border-top:#A7C192 1px solid;border-left:#A7C192 1px solid;}
+table.query td,table.query th{border-bottom:#A7C192 1px solid;border-right:#A7C192 1px solid;text-align:center;height:25px;}
+
+/***forum***/
+div.mo_forum {
+	margin-bottom: 7px;
+}
+div.mo_forum div.md_top,
+div.mo_forum_view div.md_top,
+div.mo_forum_post div.md_top {
+	height: 10px;
+	background: none;
+	display:none;
+}
+div.mo_forum_post{
+	width:100%;
+}
+div.mo_forum div.control {
+	background: #DBF0D2;
+	padding: 3px;
+	color:#333;
+}
+div.mo_forum div.forumlist{margin-top:5px;}
+div.mo_forum div.control img {
+	padding-right:5px;
+}
+div.mo_forum table {
+	width: 100%;
+
+}
+div.mo_forum table.forumlist {
+	margin-top: 5px;
+	background: #96d1e9;
+	height:30px;
+}
+div.mo_forum table td,div.mo_forum_post table td {
+	vertical-align: middle;
+}
+table.forumlist thead td {
+	background: #96d1e9;
+	border-bottom: 1px #999 solid;
+	padding: 5px 0 3px 3px;
+}
+table.forumlist tbody td {
+	vertical-align: middle;
+	padding: 5px;
+	background: #ccc;
+}
+div.mo_forum .row_01 {
+	background: #FFF;
+}
+div.mo_forum .row_02 {
+	background: #F3F3F3;
+}
+div.mo_forum a {
+	text-decoration: none;
+}
+div.smiles {
+	display: inline;
+	float:left;
+	clear:right;
+	padding: 0 3px;
+	text-align: center;
+}
+table.forumpost {
+	margin: 10px 0;
+}
+p.square {
+	clear: left;
+}
+div.square {
+	display: block;
+}
+p.inline {
+	clear: right;
+}
+div.inline {
+	float: left;
+}
+div.reply {
+	clear: left;
+}
+div.bbsearch div.md_top div.layer_01{
+	background:url("images/forum_find.gif") no-repeat;
+	padding-left:21px;
+}
+div.bbsearch div.md_top div.layer_02,
+div.bbsearch div.md_top div.layer_03,
+div.bbsearch div.md_top div.layer_01 h3 {
+	background: #D0FFC0;
+	color:#4fa0c0;
+}
+div.bbsearch {
+	margin-bottom: 5px;
+}
+div.mo_forum_post div.md_middle div.layer_01 div.control{
+	background: #D0FFC0;
+	padding:5px;
+	color:#666;
+}
+
+/***list***/
+td.old_price_left,td.new_price_left {
+        text-align: right !important;
+}
+td.new_price_right{
+        text-align: left !important;
+}
+
+td.old_price_right {
+    text-align: left !important;
+	font-family: ;
+	color:#121212;
+	text-decoration: line-through;
+}
+
+div.ptlist div.md_top {
+	display: none;
+}
+/* 商品分類 相關連結模組底線 */
+div.ptlist {
+	margin-bottom: 0px;
+}
+div.list {
+	clear: both;
+	margin-bottom: 5px;
+}
+div.list a {
+	text-decoration: none;
+}
+/*重要*/
+div.desc {
+/*	margin: 2px 5px 10px 5px;
+	padding: 10px 9px 5px 9px;
+	border-top: 1px #6D855D dotted;
+border-bottom: 1px #6D855D dotted;
+	background: #FfffFF ;*/
+}
+
+table.cglist {
+	width: 100%;
+	border: 1px #999 solid;
+	border-width: 1px 0 0 1px;
+}
+table.cglist td {
+	border: 1px #999 solid;
+	border-width: 0 1px 1px 0;
+}
+table.cglist td {
+	padding: 3px;
+}
+table.cglist div {
+	text-align: left;
+}
+table.cglist div.normal {
+	padding: 5px 7px;
+	border: 1px #999 outset;
+}
+table.cglist div.over {
+	padding: 5px 7px;
+	background: #ECECEC;
+	border: 1px #999 outset;
+}
+table.cglist div.down {
+	padding: 6px 6px 4px 8px;
+	background: #ffffff;
+	border: 1px #999 inset;
+}
+
+/***shadow***/
+/*陰影效果 內容邊框及底色設定*/
+td.cm {
+        border: 1px #DDDDDD solid;
+        padding: 4px 2px;
+        vertical-align: top;
+		/*background: #FFF;*/
+}
+/*陰影效果 右下暗部設定*/
+td.rb {
+        width: 3px;
+        height: 3px;
+        /*background: #E0E0E0;*/
+}
+/*陰影效果 右暗部設定*/
+td.rm {
+        width:3px;
+        /*background: #E0E0E0;*/
+        vertical-align: top;
+}
+/*陰影效果 右上亮部設定*/
+div.rm {
+        width: 3px;
+        height: 10px;
+     /*   background: #FFF;*/
+}
+
+td.lm {
+        width:4px;
+		vertical-align: top;
+}
+/*陰影效果 外圈div框架設定*/
+div.lm {
+	width: 4px;
+	vertical-align: top;
+}
+/*陰影效果 下暗部設定*/
+td.cb {
+        height:3px;
+        /*background: #E0E0E0;*/
+
+}
+/*陰影效果 左下亮部設定*/
+div.cb {
+        height: 3px;
+        width: 10px;
+       /* background: #FFF;*/
+}
+
+td.cb,td.rb,td.lb,td.ct,td.rt,td.lt {
+        width: 3px;
+}
+
+
+/***ptdetail***/
+div.mo_ptdetail {
+	margin: 0 3px 3px 0;
+}
+div.mo_ptdetail div.md_top {
+	display: none;
+}
+div.mo_ptdetail div.path {
+	float:right;
+	padding-right:10px;
+	padding-top:15px;
+}
+div.ptdet {
+}
+/*重要*/
+td.haveimage_1 {
+/*        padding-left: 5px;*/
+}
+table.largeimage_1 {
+	float: left;
+	clear: left;
+	width: 150px;
+}
+/* 商品明細 框架顯示設定 */
+table.largeimage_2 {
+	float: left;
+	display: block;
+}
+/* 商品明細 大圖設定 */
+.largeimage_2 img {
+	padding-right: 10px;
+}
+div.haveimage_2 {
+	padding: 2px;
+}
+table.largeimage_3 {
+	clear: both;
+}
+div.haveimage_3 {
+	padding: 2px;
+	clear: both;
+}
+div.relinfo {
+	margin: 0 3px 3px 0;
+}
+
+
+/***favlist***/
+div.mo_favlist {
+	margin: 0 10px 10px 10px;
+}
+div.mo_favlist table {
+	width: 100%;
+}
+div.mo_favlist table td {
+	padding: 3px;
+}
+div.mo_favlist h5 {
+	margin: 0;
+}
+div.mo_favlist div.checkall {
+	float: left;
+	margin-right: 50px;
+}
+div.mo_favlist div.page {
+	padding: 5px;
+}
+table.favlist td.row_01 {
+	background: #FFF;
+}
+table.favlist td.row_02 {
+	background: #F3F3F3;
+}
+
+/***listmod***/
+table.listmod_4 {
+	width: 100%;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+table.listmod_4 td {
+	height: 22px;
+	padding-top: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+table.listmod_4 thead td {
+    border-bottom: 1px #999 solid;
+	background: #dedede;
+}
+table.listmod_4 thead td div {
+	margin: 3px;
+}
+table.listmod_4 td.row_01 {
+	background: #FFF;
+}
+table.listmod_4 td.row_02 {
+	background: #f3f3f3;
+}
+
+table.mo_download {
+	width: 80%;
+	text-align: left;
+	margin-top: 10px;
+}
+table.desc {
+	width: 80%;
+	text-align: left;
+}
+/*** 輸入文字欄位設定 ***/
+/*** row_01 & row_02 ***/
+td.row_01_left {
+	border-bottom: 0px #EEE dotted;
+	border-top: 0px #FFF dotted;
+}
+td.row_01_right {
+	border-bottom: 0px #EEE dotted;
+	border-top: 0px #FFF dotted;
+}
+td.row_02_left {
+	border-bottom: 0px #EEE dotted;
+	border-top: 0px #FFF dotted;
+}
+td.row_01_right input,
+td.row_02_right input {
+	background: #fff;
+	border: 1px solid #B1B1B1;
+}
+
+div.links span{padding-left:8px;}
+
+/***msg***/
+div.tips {
+	padding-top: 3px;
+	text-align:right;
+}
+div.msg {
+	padding: 5px;
+	margin-top: 10px;
+	border: 0px #666 solid;
+	
+	text-align:center;
+}
+div.submit {
+	margin-top: 10px;
+	text-align: center;
+}
+div.advsearch div.md_middle div.layer_01 div.submit input {
+	height: 22px;
+	border: 1px #b1bab6 solid !important;
+	background: #c6cfcb;
+}
+.right {
+	text-align: right !important;
+}
+
+/***vote***/
+.vt-button{
+	background:#eee;
+	border:1px #000 ;
+	width:50px;
+	height:22px;
+}
+div.mo_vote {
+	padding:0px;
+	background:#fff;
+	border:1px #ccc solid;
+	
+}
+div.mo_vote div.md_top div.layer_03,
+div.mo_vote div.md_top div.layer_02,
+div.mo_vote div.md_top div.layer_01 {
+	background: transparent;
+	text-align:center;
+}
+div.mo_vote div.md_middle{
+	padding:0px 40px;
+}
+div.mo_vote table {
+	width: 100%;
+	margin: 0px 0;
+
+}
+div.mo_vote table td {
+	padding: 2px 5px 2px 3px;
+	white-space: nowrap;
+	background:#f5f5f5;
+	padding:5px;
+	border:1px #ccc solid;
+
+}
+div.mo_vote div.voting {
+	height: 9px;
+	background: url("images/voting.gif") repeat-x;
+}
+div.mo_vote div.desc {
+	margin: 0;
+}
+div.mo_vote div.close {
+	text-align: center
+}
+div.mo_vote div.close button {
+	margin: 5px;
+}
+
+
+
+/***notfound***/
+body.notfound {
+	padding-top: 15px;
+}
+div.notfound {
+	margin-left: 50px;
+	margin-right: 50px;
+}
+div.notfound div.md_middle div.layer_01 {
+	text-align: center;
+}
+div.notfound div.md_middle div.layer_01 div {
+	text-align: left;
+}
+div.notfound div.md_middle div.layer_01 div.msg {
+	width: 85%;
+	background: none;
+	border: 0;
+	color: #000;
+}
+div.notfound div.md_top div.layer_01 h3 {
+	height: 10px;
+	background: none;
+	border: 0;
+}
+
+/***** aso *****/
+div.o_block,div.o_none {
+	clear: both;
+	padding: 5px;
+	
+}
+div.dynamic-tab div.no {
+	display: block;
+	float: left;
+	color: #000;
+	cursor: hand;
+	height: 17px;
+	margin: 0px -1px 0px 2px;
+	cursor: pointer;
+	cursor: hand;
+	z-index: 1;
+	text-align: center;
+	top: 0;
+	padding: 3px 0px 0px 0px;
+	white-space: nowrap;
+	width: 100px;
+}
+div.dynamic-tab div.no div.layer_03 {
+	padding-left: 3px;
+	background: url("images/no_left.gif") no-repeat left top;
+}
+div.dynamic-tab div.no div.layer_02 {
+	padding-right: 3px;
+	background: url("images/no_right.gif") no-repeat right top;
+}
+div.dynamic-tab div.no div.layer_01 {
+	padding: 1px 3px 0 3px;
+	background: url("images/no_bg.gif") repeat-x;
+	text-align: center;
+}
+div.dynamic-tab div.layer_01 {
+	white-space: nowrap;
+	text-align: center;
+}
+div.dynamic-tab div.now {
+	display: block;
+	float: left;
+	width: 100px;
+	cursor: pointer;
+	cursor: hand;
+	text-align: center;
+	height: 20px !important;
+	z-index: 5;
+	margin: 1px -1px -2px 2px;
+	background: #FFF;
+	border-bottom: 0;
+	top: -1px;
+	position: relative;
+	padding: 1px 0px 0px 0px;
+}
+div.dynamic-tab div.now div.layer_03 {
+	padding-left: 3px;
+	background: url("images/now_left.gif") no-repeat left top;
+}
+div.dynamic-tab div.now div.layer_02 {
+	padding-right: 3px;
+	background: url("images/now_right.gif") no-repeat right top;
+}
+div.dynamic-tab div.now div.layer_01 {
+	padding: 2px 3px 0 3px;
+	background: url("images/now_bg.gif") repeat-x left 0;
+	text-align: center;
+}
+div.dynamic-tab div.o_block,div.dynamic-tab div.o_none {
+	border: 1px solid #919B9C;
+	background: #FCFCFE;
+	z-index: 2;
+	position: relative;
+	top: -2px;
+	padding: 5px;
+	width: 97%;
+}
+div.o_none {
+	display: none;
+}
+/*分類清單設定*/
+/**************************cgmenu*************************/
+/*分類清單_總外框*/
+div.mo_cgmenu {
+}
+/*分類清單_標題文字內 欄位間隔*/
+div.mo_cgmenu div.md_top div.layer_03,
+div.mo_cgmenu div.md_top div.layer_02,
+div.mo_cgmenu div.md_top div.layer_01 {
+}
+/*分類清單_中部 欄位與邊界間隔*/
+div.mo_cgmenu div.md_middle div.layer_03,
+div.mo_cgmenu div.md_middle div.layer_02,
+div.mo_cgmenu div.md_middle div.layer_01 {
+}
+/*請勿刪除*/
+.ECMenu { behavior: url(http://www.eevision.com.tw/ezcatfiles/sdt155/style/lib/cl_flyout.htc); }
+/*分類清單_中部 邊框設定*/
+.flyoutMenu{
+	border: 0;
+	color:#000;
+	border-width: 1px 0 0 1px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+/*分類清單_td 欄位間隔設0*/
+.flyoutMenu td{ 
+	padding:0px; 
+}
+/*分類清單_中部_第一級分類按鈕(滑鼠前) 顯示高度 字體 背景底色 欄位間隔 邊框等設定*/
+.flyoutLink{ 
+	height: 23px;
+	font-family: Arial, Helvetica, sans-serif;
+	z-index:99;
+}
+/*分類清單_中部_第一級分類按鈕(滑鼠前)字體顏色*/
+.flyoutLink a,
+.flyoutLink a:visited,
+.flyoutLink a:hover { color: #52544f; text-decoration: none; }
+/*分類清單_中部_第一級分類按鈕(滑鼠後) 顯示高度 字體 背景底色 欄位間隔 邊框等設定*/
+.flyoutLinkOver{
+	height: 23px;
+    padding: 1px 1px 1px 1px;
+	font-family: Arial, Helvetica, sans-serif;
+	background: #cfe7c5 url("images/cgmenu_bg.gif") repeat-x bottom;
+}
+/*分類清單_中部_第一級分類按鈕(滑鼠後)字體顏色*/
+.flyoutLinkOver a,
+.flyoutLinkOver a:visited,
+.flyoutLinkOver a:hover { color: #f75a04; text-decoration: none; }
+/*分類清單_中部_第一級分類按鈕(滑鼠點擊) 顯示高度 字體 背景底色 欄位間隔 邊框等設定*/
+.flyoutLinkDown{
+	height: 23px;
+	background-color: #cfe7c5; padding: 1px 1px 1px 1px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+/*分類清單_中部_第一級分類按鈕(滑鼠點擊)字體顏色*/
+.flyoutLinkDown a,
+.flyoutLinkDown a:visited,
+.flyoutLinkDown a:hover { color: #000; text-decoration: none; }
+/*分類清單_中部_下級分類按鈕(滑入)邊框設定*/
+.flyoutSubMenu { 
+	border:1px #56b0fe solid;
+	z-index: 99;
+}
+/*分類清單_中部_下級分類按鈕(滑鼠前) 顯示高度 字體 背景底色 欄位間隔 邊框等設定*/
+.flyoutSubLink {
+	height: 24px;
+	border:none;
+	background-color: #ffffff;
+	padding: 1px 10px 1px 15px;
+	font-family:"微軟正黑體";
+	line-height:1.8;
+	color:#333333;
+}
+/*分類清單_中部_下級分類按鈕(滑鼠前)字體顏色*/
+.flyoutSubLink a,
+.flyoutSubLink a:hover,
+.flyoutSubLink a:visited { color:#000; text-decoration: none; }
+/*分類清單_中部_下級分類按鈕(滑鼠後) 顯示高度 字體 背景底色 欄位間隔 邊框等設定*/
+.flyoutSubLinkOver {
+	height: 24px;
+	border:none;
+	background-color:#56b0fe;
+	padding: 1px 10px 1px 15px;
+	font-family:"微軟正黑體";
+	line-height:1.8;
+	/*background: #cfe7c5 url("images/cgmenu_bg.gif") repeat-x bottom;*/
+}
+/*分類清單_中部_下級分類按鈕(滑鼠後)字體顏色*/
+.flyoutSubLinkOver a,
+.flyoutSubLinkOver a:hover,
+.flyoutSubLinkOver a:visited { color: #000; text-decoration: none; }
+/*分類清單_中部_下級分類按鈕(滑鼠點擊) 顯示高度 字體 背景底色 欄位間隔 邊框等設定*/
+.flyoutSubLinkDown{
+	height: 24px;
+	border:1px #fff solid;
+	background-color: #ffffff; padding: 1px 10px 1px 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	background: none;
+}
+/*分類清單_中部_下級分類按鈕(滑鼠點擊)字體顏色*/
+.flyoutSubLinkDown a,
+.flyoutSubLinkDown a:hover,
+.flyoutSubLinkDown a:visited { color: #000; text-decoration: none; }
+
+/*ud*/
+/*前端顯示當前路徑 框架設定*/
+div.path {
+	padding-top: 8px;
+	border: 0px #A4AAB4 solid;
+	margin-bottom: 3px;
+	text-align:right;
+}
+input#SameChk {
+	margin: 0;
+}
+/*商品明細 分頁功能顯示設定*/
+div.page {
+	margin-top: 25px;
+	margin-bottom: 5px;
+	text-align: center;
+	display:none;
+}
+div.page span { 
+	margin-left: 5px;
+}
+div.other {
+	border: 0px #666 dotted;
+	padding: 4px;
+	text-align:left;
+
+}
+div.other img {
+	margin: 0 2px 0 5px;
+}
+table.other {
+	margin-top: 10px;
+	width: 100%;
+	clear: both;
+}
+table.other thead td {
+	border-bottom: 1px #A4AAB4 solid;
+}
+table.other td {
+	padding: 2px;
+	white-space: nowrap;
+}
+table.ptdet-def {
+	width: 100%;
+	background: #ffffff;
+}
+table.ptdet-def td {
+	padding: 2px;
+	white-space: nowrap;
+}
+
+
+/*빺ﳵ*/
+
+
+.ptadd {
+text-align: right;
+padding-right: 30px;
+height: 30px;
+}
+
+/*빺ﳵıͼƬ*/
+
+/*.ptadd .cart_add,
+.ptadd .cart_add:link,
+.ptadd .cart_add:visited,
+.ptadd .cart_add:hover{
+display:block;
+background: #98b32e url("images/tu.gif") no-repeat left 50%;
+padding:1px 10px 1px 30px;
+float:right;
+}
+.ptadd img {
+display: none;
+}*/
+thead th{
+color:#4c563e;
+background:#deebc7;
+}
+
+addtocart.{
+text-align: right;
+padding-right: 30px;
+height: 30px;
+}
+div.login{width:600px;margin:0 auto;}
+div.login div.md_top div.layer_01 h3 {padding-left:35px; padding-top:15px;color:#333;}
+div.login table {margin:  auto;	}
+div.login div.md_middle{padding-bottom:15px;}
+div.login div.md_top{display:none;}
+div.search{width:100%;margin:0 auto;}
+div.search div.md_top div.layer_01 h3 {padding-left:35px; padding-top:15px;color:#333;}
+div.search table {	margin:  auto;	}
+
+.mem_price_right {
+text-align:left
+}
+/*商品明細簡單說明文字 外圍間距設定*/
+td.shadow-text img{
+}
+/* ---------- 重要 ---------- */
+/* 模組底線1 */
+.md_bottom {
+	display:none;
+}
+/* 模組底線2 */
+.wrap {
+	display:none;
+}
+/* 模組底線3 */
+.bottom {
+	display:none;
+}
+/* IE8 商品明細最底層下 推薦親友 加入收藏夾 討論區 友善列印 圖文對齊 */
+.other img{
+	vertical-align: top \9;
+}
+/* 表單按鈕 確定送出 重新設定 間距 */
+input.formtab_input {
+	margin-right:15px;
+}
+/*【推薦模組建立】【相關連結模組】小圖間隔 */
+/*
+.special-link img {
+	margin-top: 10px;
+	margin-bottom: 4px;
+}
+*/
+/*會員條款頁面 文字欄位寬度*/
+div.regterm textarea {
+ width: 600px;
+}

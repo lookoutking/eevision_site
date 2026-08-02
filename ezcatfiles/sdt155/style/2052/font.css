@@ -1,0 +1,335 @@
+/* Main Style */
+/* 預設文字字體大小設定 */
+body {
+	font-family: "微軟正黑體",Arial, Helvetica, sans-serif;
+	font-size: 15px;
+}
+/* 預設輸入文字框及按鈕字體大小設定 */
+textarea,button {
+	font-family:"微軟正黑體", Arial, Helvetica, sans-serif;
+	font-size: 90%;
+}
+* html body {
+	font-size: 70%;
+}
+* html textarea, * html button {
+}
+input,h3,h5,h4 {
+	font-size: 100%;
+}
+.baseTB caption {
+	padding: 3px;
+	font-weight: bold;
+	text-align: left;
+	font-size: 14px;
+
+}
+input.count {
+	
+}
+.baseTB h4 {
+}
+.desc h3 {
+	font-size: 14px;
+	margin: 3px;
+}
+.desc h4 {
+	font-size: 12px;
+	margin: 3px;
+}
+
+/* Main Style */
+/* 預設連結文字設定 */
+a:link {
+	color: #666666;
+	text-decoration: none;
+}
+/* 預設閱覽過文字設定 */
+a:visited {
+	color: #666666;
+	text-decoration: none;
+}
+/* 預設滑鼠後文字設定 */
+a:hover {
+	color: #C83232;
+	text-decoration: underline;
+}
+.smallfont {
+	font-size: 11px;
+}
+div.company {
+	font-family:  "MS Sans Serif",Arial, Tahoma, Geneva, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #32402F;
+}
+div.md_top div.layer_01 h3 {
+	margin: 0px;
+}
+div.navbar li a,
+div.navbar li a:link,
+div.navbar li a:visited {
+font-family:"Times New Roman", Times, serif;
+font-size:12px;
+font-weight: bold;
+color: #4c563e ;
+text-decoration: none;
+}
+div.navbar li a:hover {
+	color: #000 ;
+}
+
+div.searchbar input.keyword {
+	font-family: "MS Shell Dlg", "MS Sans Serif",Arial, Geneva, sans-serif;
+}
+div.counter {
+}
+div.foot div.copyright {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #999999;
+}
+div.md_top div.layer_01 h3,
+div.login div.md_top div.layer_01 h3,
+div.account div.md_top div.layer_01 h3{
+	font-family: Arial,Verdana, Tahoma, "MS Sans Serif", Geneva, sans-serif;
+	font-weight: bold;
+	color: #2b6a19;
+}
+div.col_02 div.noborder div.md_top h3,
+div.col_02 div.showborder div.md_top h3{
+color:#FF6633;
+
+}
+div.title {
+	font-weight: bold;
+	color: #4c563e;
+}
+div.acctmsg div.msg {
+	font-size: 12pt;
+}
+table.viewcart thead td {
+	font-weight: bold;
+	color: #000;
+}
+
+div.msg {
+	color: #666666;
+}
+div.mo_favlist h5 {
+}
+div.mo_vote div.msg {
+	font-family: 12px;
+}
+div.mo_vote div.md_top div.layer_01 h3 {
+	color:#cc0033 !important;
+	text-align: center;
+}
+
+div.mo_vote table td {
+	font-family: arial;
+}
+/*前端顯示當前路徑 文字設定*/
+div.path,div.path span {
+	color:#666666;
+	font-family: Arial, Helvetica, sans-serif;
+	padding-bottom:6px;
+}
+/*前端顯示當前路徑 文字滑鼠後*/
+div.path a {
+	text-decoration: none;
+}
+/*商品名稱 最底層大標題*/
+div.ptname {
+	font-size: 16px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #C83232;
+	text-decoration: none;
+	line-height: 22px;
+	padding-top: 40px;
+	padding-left: 4px;
+}
+/*商品明細頁面 內容純文字設定*/
+td.ptdet-text,div.haveimage_2,div.haveimage_3,div.noimage {
+	font-size: 12px;
+	color:#666666;
+}
+/*商品明細頁面 連結文字 滑鼠前*/
+td.ptdet-text a,
+td.ptdet-text a:link,
+td.ptdet-text a:visited {
+	color: #C83232;
+	text-decoration: none;
+}
+/*商品明細頁面 連結文字 滑鼠後*/
+td.ptdet-text a:hover {
+	color: #C83232;
+	text-decoration: underline;
+}
+
+div.account td.row_01_left,table.account td.row_01_left {
+	color: #666;
+}
+div.account td.row_02_left,table.account td.row_02_left {
+	color: #666;
+}
+div.acctmsg div.msg {
+	color: #f00;
+}
+div.login td.row_01_left {
+        font-weight: bold;
+	color: #555752;
+}
+div.login td.row_02_left {
+        font-weight: bold;
+	color: #000;
+}
+body.popcart a:hover {
+	color: #000;
+	background-color: #526e85;
+}
+table.bill thead td,table.forumlist thead td,table.listmod_4 thead td {
+	font-weight: bold;
+	color: #000;
+}
+table.cglist div a {
+	text-decoration: none;
+	font-weight: bold;
+	color: #3C60C5;
+}
+div.tips {
+	color: #FF7401;
+}
+div.submit a, div.submit a:link, div.submit a:visited{
+	text-decoration: none;
+	padding: 2px;
+}
+div.submit a:hover {
+	background: #EEEEEE;
+	color: #444444;
+	padding: 2px;
+}
+/*【推薦模組建立】【相關連結模組】更多頁面裡的 頭條商品．整齊排列．陰影效果 商品明細標題文字 滑鼠前*/
+span.shadow-ptname a,
+span.shadow-ptname a:link,
+span.shadow-ptname a:visited {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: bold;
+	color: #333333;
+	text-decoration: none;
+	background-image: url(pictures/css_icon1.gif);
+	background-repeat: no-repeat;
+	padding-left: 13px;
+	display: block;
+}
+/*【推薦模組建立】【相關連結模組】更多頁面裡的 頭條商品．整齊排列．陰影效果 商品明細標題文字 滑鼠後*/
+span.shadow-ptname a:hover {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: bold;
+	color:#C83232;
+}
+/*【推薦模組建立】【相關連結模組】商品明細標題文字顏色 滑鼠前*/
+a.special-link,
+a.special-link:link,
+a.special-link:visited {
+	color:#333333;
+} 
+/*【推薦模組建立】【相關連結模組】商品明細標題文字顏色 滑鼠後*/
+a.special-link:hover {
+	color:#C83232;
+}
+/*【推薦模組建立】【相關連結模組】更多頁面裡的 頭條商品．整齊排列．陰影效果 商品明細簡單說明文字*/
+td.shadow-text {
+	line-height:16px;
+	color:#8C8C8C;
+}
+/*加入購物車 文字 滑鼠前*/
+a.cart_add,a.cart_add:link,a.cart_add:visited {
+	font-size: 11px;
+	line-height: 14px;
+	font-family: Tahoma;
+	color: #6EBE28;
+	text-decoration: none;
+	font-weight: bold;
+}
+/*加入購物車 文字 滑鼠後*/
+a.cart_add:hover {
+	font-size: 11px;
+	line-height: 14px;
+	font-family: Tahoma;
+	color: #C83232;
+	text-decoration: underline;
+	font-weight: bold;
+}
+div.dynamic-tab div.now {
+	color: #663300;
+}
+div.dynamic-tab div.now div.layer_01 {
+	font-weight: bold;
+}
+div.nohr div.md_middle div.layer_01 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	text-align: center;
+}
+/*商品明細 簡單說明 文字 第一行第一個字間距設定*/
+td.shadow-text a,td.shadow-text a:link,td.shadow-text a:visited  {
+	/*padding: 3px;*/
+}
+/*商品明細 小圖 外圍間距設定*/
+td.shadow-text a img {
+	padding-top: 0;
+	padding-right: 2px;
+	padding-bottom: 5px;
+	padding-left: 0;
+}
+
+/*Ethan*/
+div.desc {
+
+}
+table.other thead td {
+	font-weight: bold;
+	color: #44447E;
+}
+/*售價 數字*/
+td.new_price_right {
+	font-weight: bold;
+	color: #C83232;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	/*text-align: left;*/
+}
+span.headline_name {
+	font-size: 16px;
+	font-weight: bold;
+}
+
+div.login div.tips {
+	font-weight: normal;
+	color:#f00;
+}
+div.login div.md_top div.layer_01 h3{
+	color:#32510b;
+	text-align:center;
+	padding-right:1px;
+}
+div.link {
+font-weight: bold;
+}
+.baseTH {
+font-weight: bold;
+}
+div.reply h4 {
+margin: 0;
+font-size: 12px;
+}
+
+div.md_top h3{
+	padding:4px 0 0 5px;
+}

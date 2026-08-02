@@ -1,0 +1,566 @@
+@charset "utf-8";
+/* reset */
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	font-size: 100%;
+	background: transparent;
+}
+body {
+	line-height: 1;
+	-webkit-box-sizing:border-box;
+	box-sizing:border-box;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after, q:before, q:after {
+	content: '';
+	content: none;
+}
+:focus {
+	outline: 0;
+}
+ins {
+	text-decoration: none;
+}
+del {
+	text-decoration: line-through;
+}
+/*=================================================*/
+
+/* CSS Document */
+body {
+	background:url(../img/img/5535/body-bg.png) no-repeat 50% top #f9f9f9;
+	font-family:"微軟正黑體";
+	font-size:15px !important;
+	color:#666666;
+}
+.bg1{
+	background:url(../img/img/5535/body-bg-title-zw.png) no-repeat 435px 210px;
+}
+.bg2{
+	background:url(../img/img/5535/body-bg-title-ch.png) no-repeat 435px 210px;
+}
+.bg3{
+	background:url(../img/img/5535/body-bg-title-en.png) no-repeat 435px 210px;
+}
+.container {
+	width:100%;
+}
+.mainhead, .mainbody {
+	width:1000px;
+	margin:0px auto;
+}
+.header {
+	width:1000px;
+	margin:0 auto;
+	position:relative;
+	height:406px;
+	overflow:hidden;
+}
+.linkBOX {
+	position:absolute;
+	left:425px;
+	top:16px;
+}
+.linkBOX li {
+	float:left;
+	text-align:center;
+}
+.linkBOX li a {
+	display:inline-block;
+	width:60px;
+	height:30px;
+	line-height:30px;
+	text-decoration:none;
+	font-size:13px;
+	color:#05285d;
+	padding-left:5px;
+	font-weight:bold;
+}
+.linkBOX li a:hover {
+	text-decoration:underline;
+}
+.linkBOX li a img:hover, .sdt img:hover {
+	filter: alpha(opacity=70);
+	opacity: 0.7;
+	-moz-opacity: 0.7;
+}
+.searchbox {
+	position:absolute;
+	right:20px;
+	top:18px;
+}
+.searchbox form {
+	border:none;
+	height:25px;
+}
+.searchbox .btn {
+	margin:0px;
+	padding:0px;
+	width:50px;
+	background:#333333;
+	border:none;
+	color:#FFF;
+	height:25px;
+	margin-left:-5px;
+	position:absolute;
+	top:0px;
+	right:0px;
+}
+.searchbox .serch-text {
+	margin:0px;
+	padding:0px;
+	width:150px;
+	background:#e6e6e6;
+	border:none;
+	color:#000;
+	height:25px;
+	outline:none;
+	padding-left:5px;
+	position:absolute;
+	top:0px;
+	right:50px;
+}
+.mainbody {
+	width: 1000px;
+	margin: 0 auto;
+	min-height: 500px;
+	background:url(../img/img/5535/content-bg.png) no-repeat 0 0;
+}
+.mainfoot {
+	width:100%;
+	height:210px;
+	background:url(../img/img/5535/footer-bg.jpg) repeat-x 0 0;
+}
+.footerbox {
+	width:1000px;
+	margin:0 auto;
+	height:160px;
+	padding-top:50px;
+	position:relative;
+	text-align:left;
+}
+.footerbox p {
+	font-size:12px;
+	color:#f0f0f0;
+	line-height:1.8;
+	padding-bottom:20px;
+}
+.footerbox p span {
+	padding-right:20px;
+}
+.sdt {
+	position:absolute;
+	right:0px;
+	bottom:10px;
+}
+.memberBOX {
+	width:280px;
+	height:200px;
+	background:url(../img/img/5535/member-line.jpg) no-repeat 50% 100%;
+	text-align:center;
+	margin-top:25px;
+}
+.memberBOX table {
+	width:220px;
+	margin:0 auto;
+}
+.memberBOX table table {
+	width:150px;
+	margin:0 auto;
+}
+.memberBOX .row_01_left, .memberBOX .row_02_left {
+	font-size:13px;
+	padding-right:10px;
+}
+.memberBOX .row_01_right input, .memberBOX .row_02_right input {
+	margin:0px;
+	padding:0px;
+	border:none;
+	width:140px;
+	height:30px;
+	padding-left:10px;
+	background:#eee;
+}
+.memberBOX .row_login {
+	height:65px;
+}
+.memberBOX .row_login input {
+	border:none;
+	background:url(../img/img/5535/member-login.jpg) repeat-x 0 0;
+	color:#FFF;
+	width:120px;
+	height:35px;
+}
+.memberBOX .memlogin-link1 {
+	color:#e93341;
+	text-decoration:none;
+}
+.en .memlogin-link1 {
+	width:100px;
+	display:block;
+}
+.memberBOX .memlogin-link1:after {
+	content:"│";
+	color:#666666;
+	padding-left:5px;
+}
+.en .memlogin-link1:after {
+	content:"│";
+	color:#666666;
+	padding-left:15px;
+}
+.memberBOX .memlogin-link2 {
+	color:#666;
+	text-decoration:none;
+}
+.en .memlogin-link2 {
+	width:120px;
+	display:block;
+}
+div.mo_cgmenu h3 {
+	display:none;
+}
+.homepage .showcontent {
+	background:url(../img/img/5535/eevision.png) no-repeat 0 0;
+	width:720px;
+	height:280px;
+}
+.homepage .showcontent table tr:first-child td {
+	height:20px;
+}
+.homepage span.shadow-ptname a, .homepage span.shadow-ptname a:link, .homepage span.shadow-ptname a:visited {
+	font-size:20px;
+	font-weight:bold;
+	color:#145187;
+	font-family:"微軟正黑體" !important;
+}
+.homepage .showcontent .shadow-ptname {
+	margin-left:45px !important;
+}
+.newsBOXO h3 {
+	font-size:20px;
+	font-weight:bold;
+	color:#145187;
+	font-family:"微軟正黑體" !important;
+	padding-left:45px !important;
+}
+.abouteevision {
+	width:660px;
+	padding:5px 15px 13px 25px;
+	border-bottom:1px dotted #b0b0b0;
+}
+.abouteevision p, td.shadow-text {
+	font-family:"微軟正黑體" !important;
+	font-size:15px;
+	color:#666;
+	line-height:28px;
+	text-align:justify;
+	letter-spacing:1px;
+}
+.abouteevision .pic {
+	float:right;
+	margin-left:15px;
+}
+.abouteevision .aboutlink {
+	display:block;
+	color:#1055a6;
+	font-weight:bold;
+	clear:both;
+	text-align:right;
+	padding:5px 0;
+	letter-spacing:0px;
+}
+.abouteevision .aboutlink:hover {
+	text-decoration:underline;
+	
+	
+}
+/*==========*/
+
+.flyoutLinkOver {
+	background:transparent !important;
+}
+.homepage div.col_02 {
+	padding:0px;
+}
+/*.homepage div.col_02 {
+	width:670px;
+	padding-left:30px;
+}*/
+div.ptname {
+	background:url(../img/img/5535/690994001.png) no-repeat 0 35px;
+	font-size: 16px;
+	font-family: "微軟正黑體";
+	font-weight: bold;
+	color: #fff;
+	text-decoration: none;
+	line-height: 22px;
+	height: 40px;
+	padding-top: 45px;
+	padding-left: 20px;
+}
+.contentBOX {
+	padding-bottom:25px;
+}
+.contentBOX p {
+	font-size:15px !important;
+	padding:4px 15px 0px 15px;
+	line-height:21px;
+	letter-spacing:1px;
+}
+.title2 {
+	color:#13438b !important;
+	font-size:15px !important;
+	font-weight:bold;
+	padding:10px 0 10px 6px !important;
+}
+.pushin1 {
+	padding-left:45px !important;
+}
+.pushin2 {
+	padding-left:25px !important;
+}
+.blacktitle {
+	color:#000;
+	font-size:15px;
+	font-weight:bold;
+}
+.paddingbox {
+	padding-bottom:30px !important;
+}
+.servicebox {
+	padding-bottom:40px;
+}
+.servicebox p {
+	line-height: 25px;
+	padding:0 15px;
+	letter-spacing:1px;
+}
+.servicebox img {
+	padding-bottom:10px;
+}
+.upbox {
+	margin-top:-30px;
+	padding-bottom:15px;
+}
+.showcontent {
+	background:url(../img/img/5535/pd-bg.png) no-repeat 0 0;
+	width:350px;
+	height:215px;
+	overflow:hidden;
+}
+.showcontent table {
+	height:150px !important;
+}
+.showcontent .shadow-link {
+	padding-top:25px !important;
+	font-size:18px !important;
+	padding-left:0px !important;
+	font-family:"微軟正黑體" !important;
+	color:#13438b !important;
+	font-weight:bold;
+	line-height:1.2 !important;
+}
+
+.showcontent td.shadow-text {
+	width: 290px;
+	overflow: hidden;
+	padding: 0px 10px 0px 25px;
+	height: 120px !important;
+	display: block;
+}
+.homepage .showcontent td.shadow-text {
+	width: 700px !important;
+	overflow: hidden;
+	padding: 0px 0px 0px 25px;
+	height: 300px !important;
+}
+.showcontent .shadow-ptname {
+	border-bottom:1px dotted #999;
+	width:285px;
+	margin-left:25px;
+	display:block;
+	padding-bottom:10px;
+}
+.showcontent > table > tbody > tr:first-child > td {
+	height:60px !important;
+	overflow:hidden;
+}
+.redtext {
+	color:#900;
+	font-weight:bold;
+}
+.TBBOX {
+	width:680px;
+	border-collapse:collapse;
+	text-align:center;
+}
+.TBBOX tr td {
+	padding:20px 0;
+	font-size:15px;
+	border-collapse:collapse;
+	border:1px solid #666666;
+}
+.TBBOX .tdcolor1 {
+	background:#00ccff;
+	color:#000 !important;
+}
+.TBBOX .tdcolor2 {
+	background:#c0c0c0;
+	color:#000 !important;
+}
+.TBBOX .tdcolor3 {
+	background:#ffff00;
+	color:#000 !important;
+}
+/*===============左邊選單===========*/
+div.flyoutSubMenu {
+	border: 1px solid #ededed !important;
+}
+div.flyoutSubMenu > ul {
+	border-top:5px solid #fff !important;
+	border-bottom:5px solid #fff !important;
+}
+div.flyoutSubLink {
+	background-color: #ededed !important;
+	border-left:5px solid #fff !important;
+	border-right:5px solid #fff !important;
+}
+div.flyoutSubLink ul {
+	background-color: #ededed !important;
+}
+.flyoutSubLink a, .flyoutSubLink a:hover, .flyoutSubLink a:visited {
+	color:#17498b !important;
+
+	font-weight:bold !important;
+	font-family:"微軟正黑體" !important;
+}
+.flyoutSubLink a:hover {
+	text-decoration:underline !important;
+}
+.flyoutSubLinkOver {
+	background-color:#ededed !important;
+}
+.flyoutLinkDown {
+	background-color:#ededed !important;
+}
+div.flyoutSubLink {
+	padding-left: 10px !important;
+	width:inherit !important;
+	height:35px !important;
+	line-height:35px !important;
+}
+/*==========================加入會員表單設定*/
+div.tips{
+	color:#C00;
+}
+div.title{
+	border-top: 1px #0188c8 solid;
+	border-left: 1px #0188c8 solid;
+	boeder-right: 1px #0188c8 solid;
+	background: #0188c8;
+}
+div.title{
+	color:#FFF;
+}
+table.account {
+	border: 1px #0188c8 solid;
+	border-collapse:collapse;
+}
+table.account td{
+	border: 1px #0188c8 solid;
+	padding:10px 0;
+}
+div.submit{
+	margin:25px 0;
+}
+/*==================搜尋頁*/
+.page_search .abouteevision{
+	padding:0px !important;
+}
+.page_search div.search{
+	width:700px;
+}
+.page_search div.search div.path span{
+	margin-right:20px !important;
+}
+
+.page_search div.search div.md_top div.layer_01 h3{
+	display:block;
+	background: url(../img/img/5535/690994001.png) no-repeat 0 0px;
+	font-size: 16px;
+	font-family: "微軟正黑體";
+	font-weight: bold;
+	color: #fff;
+	padding:15px 0 15px 15px;
+}
+/*==================簡體==*/
+.abouteev-ch {
+	padding-top:25px;
+	width:700px;
+	height:275px;
+	background:url(../img/img/5535/eevision.png) no-repeat 0 0;
+}
+.title-ch{
+	font-size: 20px;
+	font-weight: bold;
+	color: #145187;
+	font-family: "微軟正黑體" !important;
+	border-bottom: 1px dotted #999;
+	width: 285px;
+	padding-bottom:15px;
+	margin-left:48px;
+	margin-bottom:15px;
+}
+.abouteev-ch p {
+	font-family: "微軟正黑體" !important;
+	font-size: 15px;
+	color: #666;
+	line-height: 28px;
+	text-align: justify;
+	letter-spacing: 1px;
+}
+.content-ch {
+	background:url(../img/img/5535/about-eevision.jpg) no-repeat right 0;
+	padding:0 300px 0 50px;
+	height:200px;
+}
+.morebox-ch{
+	display: block;
+	color: #1055a6 !important;
+	font-weight: bold;
+	clear: both;
+	text-align: right;
+	padding: 5px 0;
+}
+.morebox-ch:hover{
+	text-decoration:underline;
+}
+
+.contactUS{
+	border-collapse:collapse;
+}
+.contactUS tr td{
+	padding:10px 0;
+	border-bottom:1px dotted #ccc;
+}
+.title-ch a{
+	text-decoration:none;
+	color:#145187;
+}
+.LOGO{
+	position:absolute;
+	left:0px;
+	top:30px;
+	display:block;
+	width:250px;
+	height:60px;
+}
