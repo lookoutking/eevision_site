@@ -50,11 +50,11 @@ right: 2px;
 top: 3px;
 width: 18px;
 height: 18px;
-background: url("http://www.eevision.com.tw/front/mo/Mo8/style/common/images/closenormal.gif") no-repeat !important;
+background: url("images/closenormal.gif") no-repeat !important;
 text-indent: -9999px;
 }
 a.close:hover {
-background: url("http://www.eevision.com.tw/front/mo/Mo8/style/common/images/closehover.gif") no-repeat !important;
+background: url("images/closehover.gif") no-repeat !important;
 }
 #logdiv .row_01_left,
 #logdiv .row_02_left {
