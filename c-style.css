@@ -1,0 +1,7 @@
+body {  font-size: 9pt; color: #ffffff}
+div {  font-size: 9pt; color: #ffffff}
+table {  font-size: 9pt; color: #ffffff}
+
+a:visited { font-size: 9pt; color: #00ccff; text-decoration: none }
+a:link { font-size: 9pt; color: #00CCFF; text-decoration: none }
+a:hover { font-size: 9pt; color: #CCCC99; text-decoration: underline }
